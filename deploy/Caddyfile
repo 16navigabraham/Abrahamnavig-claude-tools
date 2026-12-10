@@ -10,3 +10,11 @@ bills.{$DOMAIN} {
 	encode gzip
 	reverse_proxy qorebills:8787
 }
+
+# Cadence rhythm game (github.com/16navigabraham/Google-Ai-Studio-Cadence), a personal side project.
+# Add a DNS A record for cadence.<your domain> first. The container joins the shared "edge" network;
+# until it runs, this address answers 502.
+cadence.{$DOMAIN} {
+	encode gzip
+	reverse_proxy cadence:3000
+}
